@@ -1,0 +1,1 @@
+a modern dark-slate digital contractor portfolio and website storefront with live filtering and search, a built-in database tracker backed by localStorage, an "Add New Website" modal, a "Buy / Inquire" modal, and a one-click CSV copy feature so you can easily paste your records into Google Sheets.
